@@ -19,11 +19,14 @@ scores to its own file, so they can be compared and used together:
     c   the same as b, plus a few solved examples taken from the OTHER
         training words (never from the word being scored, and never from
         the test word). This one does use training labels.
+    d   the same as c, but the examples are all from the same era (old or
+        modern) as the sentence that is being scored.
 
 Input:  data/interim/sv_master.csv, data/interim/sv_splits.csv
 Output: data/processed/sv_claude_scores.csv    (prompt a: claude_score)
         data/processed/sv_claude_scores_b.csv  (prompt b: claude_score_b)
         data/processed/sv_claude_scores_c.csv  (prompt c: claude_score_c)
+        data/processed/sv_claude_scores_d.csv  (prompt d: claude_score_d)
 
 Before running, set your API key in the terminal (it costs API credit):
     PowerShell:   $env:ANTHROPIC_API_KEY = "sk-ant-..."
@@ -70,6 +73,9 @@ OUTPUT_DIR = PROJECT_DIR / "data" / "processed"
 # For prompt c: how many characters of the sentence to show on each side
 # of the target word in an example (keeps the examples short)
 EXAMPLE_WINDOW = 150
+
+# For prompt d: how many examples with label 1, and how many with label 0
+EXAMPLES_PER_LABEL = 8
 
 
 def output_file(prompt):
@@ -138,6 +144,28 @@ def mark_target(row):
     return text[:start] + "[" + text[start:end] + "]" + text[end:]
 
 
+def format_example(row):
+    """The text of one solved example."""
+    # Only show the part of the sentence around the target word
+    marked = mark_target(row)
+    left = max(0, row["start"] - EXAMPLE_WINDOW)
+    right = row["end"] + 2 + EXAMPLE_WINDOW  # +2 for the brackets
+    snippet = marked[left:right]
+
+    if row["label"] == 1:
+        judgment = "the defined sense applies"
+    else:
+        judgment = "the defined sense does not apply"
+
+    return (
+        f"\nTarget word: {row['word']}\n"
+        f"Year: {row['year']}\n"
+        f"Sentence: ... {snippet} ...\n"
+        f"Definition: {row['definition']}\n"
+        f"Annotators: {judgment}\n"
+    )
+
+
 def make_examples(master, train_words, scored_word):
     """
     For prompt c: pick solved examples from the other training words.
@@ -164,34 +192,69 @@ def make_examples(master, train_words, scored_word):
                   negatives.sample(1, random_state=0).iloc[0]]
 
         for row in chosen:
-            # Only show the part of the sentence around the target word
-            marked = mark_target(row)
-            left = max(0, row["start"] - EXAMPLE_WINDOW)
-            right = row["end"] + 2 + EXAMPLE_WINDOW  # +2 for the brackets
-            snippet = marked[left:right]
-
-            if row["label"] == 1:
-                judgment = "the defined sense applies"
-            else:
-                judgment = "the defined sense does not apply"
-
-            parts.append(
-                f"\nTarget word: {row['word']}\n"
-                f"Year: {row['year']}\n"
-                f"Sentence: ... {snippet} ...\n"
-                f"Definition: {row['definition']}\n"
-                f"Annotators: {judgment}\n"
-            )
+            parts.append(format_example(row))
     return EXAMPLES_INTRO + "".join(parts)
 
 
-def make_instructions(prompt, master, train_words, scored_word):
-    """The instructions (system prompt) for one prompt version and word."""
+def make_examples_same_era(master, train_words, scored_word, era):
+    """
+    For prompt d: like make_examples, but every example comes from the
+    same era ("old" or "modern") as the sentence that is being scored.
+
+    The idea: old newspaper sentences are judged with the help of other old
+    sentences, and modern ones with modern ones.
+
+    We still want 16 examples, 8 with label 1 and 8 with label 0. Not every
+    word has sentences in both eras, so we go around the other training
+    words in turn, taking one sentence from each, until we have 8.
+    """
+    same_era = master[(master["era"] == era)
+                      & (master["word"].isin(train_words))
+                      & (master["word"] != scored_word)]
+
+    chosen = []
+    for label in [1, 0]:
+        # For every word: its sentences with this label, in a fixed random
+        # order. For label 1, the ones with several senses come first.
+        queues = []
+        for word in sorted(same_era["word"].unique()):
+            rows = same_era[(same_era["word"] == word)
+                            & (same_era["label"] == label)]
+            rows = rows.sample(frac=1, random_state=0)
+            if label == 1:
+                several = rows["gold_senses"].str.contains(";")
+                rows = pd.concat([rows[several], rows[~several]])
+            if len(rows) > 0:
+                queues.append([row for _, row in rows.iterrows()])
+
+        # Take one sentence from each word in turn until we have 8
+        picked = []
+        while len(picked) < EXAMPLES_PER_LABEL and len(queues) > 0:
+            for queue in queues:
+                if len(picked) < EXAMPLES_PER_LABEL and len(queue) > 0:
+                    picked.append(queue.pop(0))
+            queues = [queue for queue in queues if len(queue) > 0]
+        chosen = chosen + picked
+
+    # Show the examples word by word, like in prompt c
+    chosen.sort(key=lambda row: (row["word"], -row["label"]))
+    return EXAMPLES_INTRO + "".join(format_example(row) for row in chosen)
+
+
+def make_instructions(prompt, master, train_words, scored_word, era=None):
+    """
+    The instructions (system prompt) for one prompt version and word.
+    Prompt d also needs the era of the sentences that will be scored.
+    """
     if prompt == "a":
         return INSTRUCTIONS
     if prompt == "b":
         return INSTRUCTIONS_B
-    return INSTRUCTIONS_B + make_examples(master, train_words, scored_word)
+    if prompt == "c":
+        return INSTRUCTIONS_B + make_examples(master, train_words, scored_word)
+    return INSTRUCTIONS_B + make_examples_same_era(
+        master, train_words, scored_word, era
+    )
 
 
 def make_prompt(row, prompt="a"):
@@ -205,7 +268,7 @@ def make_prompt(row, prompt="a"):
             f"Definition: {row['definition']}"
         )
 
-    # Prompts b and c also give the year
+    # Prompts b, c and d also give the year
     return (
         f"Target word (dictionary form): {row['word']}\n\n"
         f"Year: {row['year']}\n\n"
@@ -246,7 +309,11 @@ def score_one(client, row, prompt="a", instructions=INSTRUCTIONS):
         print("  rate limited, skipping", row["sentence_id"])
         return None, 0, 0
     except anthropic.APIStatusError as error:
-        print("  API error", error.status_code, "on", row["sentence_id"])
+        if "credit balance" in str(error.message):
+            # The account has run out of credit: every sentence will fail
+            raise
+        print("  API error", error.status_code, "on", row["sentence_id"],
+              "-", str(error.message)[:100])
         return None, 0, 0
     except anthropic.APIConnectionError:
         print("  network error on", row["sentence_id"])
@@ -295,7 +362,7 @@ def save(done, file):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--prompt", default="a", choices=["a", "b", "c"],
+    parser.add_argument("--prompt", default="a", choices=["a", "b", "c", "d"],
                         help="which version of the question to use")
     parser.add_argument("--words", default="",
                         help="only score these words, separated by commas")
@@ -344,11 +411,14 @@ def main():
         raise SystemExit(1)
 
     # The instructions are the same for all sentences of a word
+    # (for prompt d: for all sentences of a word from the same era)
     instructions = {}
-    for word in set(row["word"] for row in todo):
-        instructions[word] = make_instructions(
-            args.prompt, master, train_words, word
-        )
+    for row in todo:
+        key = (row["word"], row["era"])
+        if key not in instructions:
+            instructions[key] = make_instructions(
+                args.prompt, master, train_words, row["word"], row["era"]
+            )
 
     client = anthropic.Anthropic(max_retries=5)
 
@@ -357,7 +427,8 @@ def main():
     failed = 0
 
     def score_row(row):
-        return score_one(client, row, args.prompt, instructions[row["word"]])
+        key = (row["word"], row["era"])
+        return score_one(client, row, args.prompt, instructions[key])
 
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
         results = pool.map(score_row, todo)
