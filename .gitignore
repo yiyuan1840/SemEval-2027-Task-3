@@ -1,3 +1,4 @@
 rubric.txt
 
 __pycache__/
+.venv/
