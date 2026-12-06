@@ -4,16 +4,6 @@ import pandas as pd
 
 SEED = 67
 
-def trainTestSplit(df: pd.DataFrame, word: str):
-
-    testDF = df[df["word"] == word].reset_index(drop=True)
-    trainDF = df[df["word"] != word].reset_index(drop=True)
-
-    testDF.to_csv("data/test.csv", index=False)
-    trainDF.to_csv("data/train.csv", index=False)
-
-    return trainDF, testDF
-
 def evaluate_within_cv(df: pd.DataFrame, folds: list, predict_fn) -> list:
     """Evaluate a prediction function on within-word cross-validation folds.
     """
