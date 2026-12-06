@@ -5,7 +5,17 @@ import pandas as pd
 SEED = 67
 
 def evaluate_within_cv(df: pd.DataFrame, folds: list, predict_fn) -> list:
-    """Evaluate a prediction function on within-word cross-validation folds.
+    """Evaluate hard-label predictions with macro-F1 on each CV fold.
+
+    Inputs:
+        df: Rows with at least "word" and "label", plus model features.
+        folds: Train/validation index pairs from within_cv.
+        predict_fn: Function taking training and validation DataFrames and
+                    returning one hard prediction per validation row.
+
+    Output:
+        A list of dictionaries with each fold's macro-F1, each word's
+        mean macro-F1, and an "ALL" row averaging the word means equally.
     """
     results = []
     fold_number_by_word = {}
@@ -54,6 +64,19 @@ def evaluate_within_cv(df: pd.DataFrame, folds: list, predict_fn) -> list:
                 "fold": "mean",
                 "macro_f1": sum(word_scores) / len(word_scores)
             })
+
+    # Average the per-word means so every word contributes equally.
+    word_means = [
+        result["macro_f1"]
+        for result in results
+        if result["fold"] == "mean"
+    ]
+    if word_means:
+        results.append({
+            "word": "ALL",
+            "fold": "mean",
+            "macro_f1": sum(word_means) / len(word_means)
+        })
 
     return results
 
