@@ -21,12 +21,16 @@ scores to its own file, so they can be compared and used together:
         the test word). This one does use training labels.
     d   the same as c, but the examples are all from the same era (old or
         modern) as the sentence that is being scored.
+    e   the same as c, but the instructions start with one extra sentence
+        that asks Claude to imagine being a newspaper reporter from the
+        era of the sentence (1880s-1910s, or today).
 
 Input:  data/interim/sv_master.csv, data/interim/sv_splits.csv
 Output: data/processed/sv_claude_scores.csv    (prompt a: claude_score)
         data/processed/sv_claude_scores_b.csv  (prompt b: claude_score_b)
         data/processed/sv_claude_scores_c.csv  (prompt c: claude_score_c)
         data/processed/sv_claude_scores_d.csv  (prompt d: claude_score_d)
+        data/processed/sv_claude_scores_e.csv  (prompt e: claude_score_e)
 
 Before running, set your API key in the terminal (it costs API credit):
     PowerShell:   $env:ANTHROPIC_API_KEY = "sk-ant-..."
@@ -127,6 +131,23 @@ INSTRUCTIONS_B = (
     "100 = the defined sense clearly applies\n"
     "Use the numbers in between when you are unsure."
 )
+
+# Prompt e: one extra sentence at the very start, chosen by the era of the
+# sentence that is being scored
+ROLE_BY_ERA = {
+    "old": (
+        "Imagine you are a Swedish newspaper reporter working in the "
+        "1880s-1910s. You read and write newspaper text like this every "
+        "day, and you understand each word the way readers of that time "
+        "did.\n\n"
+    ),
+    "modern": (
+        "Imagine you are a Swedish newspaper reporter working in the "
+        "2000s-2020s. You read and write newspaper text like this every "
+        "day, and you understand each word the way readers of today "
+        "do.\n\n"
+    ),
+}
 
 EXAMPLES_INTRO = (
     "\n\nBelow are examples for other words, with the judgment of the "
@@ -244,7 +265,7 @@ def make_examples_same_era(master, train_words, scored_word, era):
 def make_instructions(prompt, master, train_words, scored_word, era=None):
     """
     The instructions (system prompt) for one prompt version and word.
-    Prompt d also needs the era of the sentences that will be scored.
+    Prompts d and e also need the era of the sentences that will be scored.
     """
     if prompt == "a":
         return INSTRUCTIONS
@@ -252,6 +273,9 @@ def make_instructions(prompt, master, train_words, scored_word, era=None):
         return INSTRUCTIONS_B
     if prompt == "c":
         return INSTRUCTIONS_B + make_examples(master, train_words, scored_word)
+    if prompt == "e":
+        return (ROLE_BY_ERA[era] + INSTRUCTIONS_B
+                + make_examples(master, train_words, scored_word))
     return INSTRUCTIONS_B + make_examples_same_era(
         master, train_words, scored_word, era
     )
@@ -362,7 +386,7 @@ def save(done, file):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--prompt", default="a", choices=["a", "b", "c", "d"],
+    parser.add_argument("--prompt", default="a", choices=["a", "b", "c", "d", "e"],
                         help="which version of the question to use")
     parser.add_argument("--words", default="",
                         help="only score these words, separated by commas")
