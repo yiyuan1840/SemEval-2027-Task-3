@@ -2,6 +2,7 @@
 
 import pandas as pd
 import statsmodels.formula.api as smf
+import numpy as np
 
 
 def fit_similarity_period_logistic(train_rows: pd.DataFrame):
@@ -78,3 +79,29 @@ def fit_similarity_era_logistic(train_rows: pd.DataFrame):
         cov_type="cluster",
         cov_kwds={"groups": train_rows["word"]},
     )
+
+
+def logistic_coefficient_table(fitted_model) -> pd.DataFrame:
+    """Return coefficient estimates and tests from a fitted logistic model.
+
+    Inputs:
+        fitted_model: A fitted statsmodels logistic regression result, such as
+            the output of fit_similarity_period_logistic or
+            fit_similarity_era_logistic.
+
+    Output:
+        A DataFrame with one row per model term, including its log-odds
+        coefficient, odds ratio, clustered standard error, 95% confidence
+        interval, and p-value.
+    """
+    confidence_intervals = fitted_model.conf_int()
+
+    return pd.DataFrame({
+        "term": fitted_model.params.index,
+        "coefficient_log_odds": fitted_model.params.to_numpy(),
+        "odds_ratio": np.exp(fitted_model.params.to_numpy()),
+        "clustered_standard_error": fitted_model.bse.to_numpy(),
+        "ci_95_lower_log_odds": confidence_intervals.iloc[:, 0].to_numpy(),
+        "ci_95_upper_log_odds": confidence_intervals.iloc[:, 1].to_numpy(),
+        "p_value": fitted_model.pvalues.to_numpy(),
+    })

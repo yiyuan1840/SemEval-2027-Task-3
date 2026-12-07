@@ -1,0 +1,6 @@
+model,text_only_features,text_macro_f1,temporal_features_added,temporal_macro_f1,macro_f1_change
+Logistic regression — definition similarity,Definition similarity,0.5410964039954853,Year + period,0.5686914129789634,0.02759500898347811
+Logistic regression — TF-IDF + definition similarity,Character n-gram TF-IDF + definition similarity,0.6211192224909472,Year + period,0.6263457356799899,0.005226513189042659
+Linear SVM — definition similarity,Definition similarity,0.5392678373152606,Year + period,0.5812369065595601,0.04196906924429944
+Linear SVM — TF-IDF + definition similarity,Character n-gram TF-IDF + definition similarity,0.6050890172916987,Year + period,0.6380165566963739,0.03292753940467519
+Naive Bayes — TF-IDF + definition similarity,Character n-gram TF-IDF + definition similarity,0.5096296984160191,Year + period,0.4912576274162497,-0.018372070999769452

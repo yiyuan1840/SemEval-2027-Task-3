@@ -151,7 +151,7 @@ def model_feature_table() -> pd.DataFrame:
             "temporal_features_added": "Year + period",
         },
         {
-            "model": "Naive Bayes - TF-IDF",
+            "model": "Naive Bayes — TF-IDF + definition similarity",
             "text_only_features": "Character n-gram TF-IDF + definition similarity",
             "temporal_features_added": "Year + period",
         },
@@ -191,7 +191,7 @@ def compare_model_macro_f1(text_results: dict, temporal_results: dict) -> pd.Dat
             "Linear SVM — TF-IDF + definition similarity + year + period",
         ),
         (
-            "Naive Bayes - TF-IDF",
+            "Naive Bayes — TF-IDF + definition similarity",
             "Naive Bayes — TF-IDF + definition similarity + year + period",
         ),
     ]

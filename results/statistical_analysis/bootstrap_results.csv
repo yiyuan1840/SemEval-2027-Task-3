@@ -1,0 +1,6 @@
+text_mean_macro_f1,temporal_mean_macro_f1,observed_delta_temporal_minus_text,bootstrap_95_ci_lower,bootstrap_95_ci_upper,n_lemmas,n_bootstrap,text_model,temporal_model
+0.5448651354108223,0.5705482576125398,0.025683122201717534,0.0008511769770173404,0.05125402492004086,9,10000,Logistic regression — definition similarity,Logistic regression — definition similarity + year + period
+0.6325915060016992,0.6298223634322695,-0.002769142569429728,-0.03358551823415279,0.025940263636578604,9,10000,Logistic regression — TF-IDF + definition similarity,Logistic regression — TF-IDF + definition similarity + year + period
+0.5430559788763123,0.5836099118358214,0.040553932959509154,0.021134583693518613,0.05934615168277914,9,10000,Linear SVM — definition similarity,Linear SVM — definition similarity + year + period
+0.6122952401226573,0.6543514428236805,0.04205620270102317,-0.003112826864720142,0.09151478461536477,9,10000,Linear SVM — TF-IDF + definition similarity,Linear SVM — TF-IDF + definition similarity + year + period
+0.5113129187560916,0.4919532178999224,-0.019359700856169226,-0.04217531613161096,0.0,9,10000,Naive Bayes — TF-IDF + definition similarity,Naive Bayes — TF-IDF + definition similarity + year + period

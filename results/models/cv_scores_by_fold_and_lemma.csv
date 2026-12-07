@@ -1,0 +1,551 @@
+word,fold,macro_f1,model,model_type
+skär,1,0.4791666666666667,Logistic regression — definition similarity,text
+skär,2,0.5396419437340154,Logistic regression — definition similarity,text
+skär,3,0.41333333333333333,Logistic regression — definition similarity,text
+skär,4,0.32142857142857145,Logistic regression — definition similarity,text
+skär,5,0.5043478260869565,Logistic regression — definition similarity,text
+fröken,1,0.4642857142857143,Logistic regression — definition similarity,text
+fröken,2,0.49712643678160917,Logistic regression — definition similarity,text
+fröken,3,0.47649572649572647,Logistic regression — definition similarity,text
+fröken,4,0.48043184885290147,Logistic regression — definition similarity,text
+fröken,5,0.5952380952380952,Logistic regression — definition similarity,text
+dumpa,1,0.5024509803921569,Logistic regression — definition similarity,text
+dumpa,2,0.6037267080745341,Logistic regression — definition similarity,text
+dumpa,3,0.6037267080745341,Logistic regression — definition similarity,text
+dumpa,4,0.6037267080745341,Logistic regression — definition similarity,text
+dumpa,5,0.5120192307692308,Logistic regression — definition similarity,text
+exportera,1,0.47916666666666663,Logistic regression — definition similarity,text
+exportera,2,0.38440492476060195,Logistic regression — definition similarity,text
+exportera,3,0.375,Logistic regression — definition similarity,text
+exportera,4,0.4,Logistic regression — definition similarity,text
+exportera,5,0.3409090909090909,Logistic regression — definition similarity,text
+fru,1,0.4729965156794425,Logistic regression — definition similarity,text
+fru,2,0.4040247678018576,Logistic regression — definition similarity,text
+fru,3,0.44999999999999996,Logistic regression — definition similarity,text
+fru,4,0.568815331010453,Logistic regression — definition similarity,text
+fru,5,0.5440900562851783,Logistic regression — definition similarity,text
+herre,1,0.4722222222222222,Logistic regression — definition similarity,text
+herre,2,0.4571428571428572,Logistic regression — definition similarity,text
+herre,3,0.5370281892021023,Logistic regression — definition similarity,text
+herre,4,0.5622988505747126,Logistic regression — definition similarity,text
+herre,5,0.5018315018315018,Logistic regression — definition similarity,text
+förort,1,0.7991071428571428,Logistic regression — definition similarity,text
+förort,2,0.5927601809954751,Logistic regression — definition similarity,text
+förort,3,0.5417156286721504,Logistic regression — definition similarity,text
+förort,4,0.6228571428571429,Logistic regression — definition similarity,text
+förort,5,0.7222222222222222,Logistic regression — definition similarity,text
+suga,1,0.35,Logistic regression — definition similarity,text
+suga,2,0.5606758832565284,Logistic regression — definition similarity,text
+suga,3,0.4901960784313726,Logistic regression — definition similarity,text
+suga,4,0.641025641025641,Logistic regression — definition similarity,text
+suga,5,0.4282744282744283,Logistic regression — definition similarity,text
+motiv,1,0.7716129032258064,Logistic regression — definition similarity,text
+motiv,2,0.7898550724637681,Logistic regression — definition similarity,text
+motiv,3,0.8644226273959794,Logistic regression — definition similarity,text
+motiv,4,0.7964912280701755,Logistic regression — definition similarity,text
+motiv,5,0.8310445276737412,Logistic regression — definition similarity,text
+skär,mean,0.4515836682499087,Logistic regression — definition similarity,text
+fröken,mean,0.5027155643308093,Logistic regression — definition similarity,text
+dumpa,mean,0.565130067076998,Logistic regression — definition similarity,text
+exportera,mean,0.3958961364672719,Logistic regression — definition similarity,text
+fru,mean,0.48798533415538625,Logistic regression — definition similarity,text
+herre,mean,0.5061047241946792,Logistic regression — definition similarity,text
+förort,mean,0.6557324635208267,Logistic regression — definition similarity,text
+suga,mean,0.49403440619759403,Logistic regression — definition similarity,text
+motiv,mean,0.8106852717658942,Logistic regression — definition similarity,text
+ALL,mean,0.5410964039954853,Logistic regression — definition similarity,text
+skär,1,0.4117647058823529,Logistic regression — TF-IDF + definition similarity,text
+skär,2,0.6415770609318996,Logistic regression — TF-IDF + definition similarity,text
+skär,3,0.4117647058823529,Logistic regression — TF-IDF + definition similarity,text
+skär,4,0.6041666666666666,Logistic regression — TF-IDF + definition similarity,text
+skär,5,0.42424242424242425,Logistic regression — TF-IDF + definition similarity,text
+fröken,1,0.47761194029850745,Logistic regression — TF-IDF + definition similarity,text
+fröken,2,0.4852941176470588,Logistic regression — TF-IDF + definition similarity,text
+fröken,3,0.7348484848484849,Logistic regression — TF-IDF + definition similarity,text
+fröken,4,0.7348484848484849,Logistic regression — TF-IDF + definition similarity,text
+fröken,5,0.734375,Logistic regression — TF-IDF + definition similarity,text
+dumpa,1,0.6947368421052631,Logistic regression — TF-IDF + definition similarity,text
+dumpa,2,0.8043184885290149,Logistic regression — TF-IDF + definition similarity,text
+dumpa,3,0.6852713178294574,Logistic regression — TF-IDF + definition similarity,text
+dumpa,4,0.7087517934002869,Logistic regression — TF-IDF + definition similarity,text
+dumpa,5,0.6255380200860832,Logistic regression — TF-IDF + definition similarity,text
+exportera,1,0.4915254237288136,Logistic regression — TF-IDF + definition similarity,text
+exportera,2,0.4827586206896552,Logistic regression — TF-IDF + definition similarity,text
+exportera,3,0.4827586206896552,Logistic regression — TF-IDF + definition similarity,text
+exportera,4,0.47368421052631576,Logistic regression — TF-IDF + definition similarity,text
+exportera,5,0.49122807017543857,Logistic regression — TF-IDF + definition similarity,text
+fru,1,0.47115384615384615,Logistic regression — TF-IDF + definition similarity,text
+fru,2,0.47115384615384615,Logistic regression — TF-IDF + definition similarity,text
+fru,3,0.47115384615384615,Logistic regression — TF-IDF + definition similarity,text
+fru,4,0.46601941747572817,Logistic regression — TF-IDF + definition similarity,text
+fru,5,0.7708628005657708,Logistic regression — TF-IDF + definition similarity,text
+herre,1,0.4722222222222222,Logistic regression — TF-IDF + definition similarity,text
+herre,2,0.47706422018348627,Logistic regression — TF-IDF + definition similarity,text
+herre,3,0.6481481481481481,Logistic regression — TF-IDF + definition similarity,text
+herre,4,0.6471647164716472,Logistic regression — TF-IDF + definition similarity,text
+herre,5,0.5961538461538461,Logistic regression — TF-IDF + definition similarity,text
+förort,1,0.8331479421579533,Logistic regression — TF-IDF + definition similarity,text
+förort,2,0.5661846496106786,Logistic regression — TF-IDF + definition similarity,text
+förort,3,0.7643097643097643,Logistic regression — TF-IDF + definition similarity,text
+förort,4,0.5833333333333333,Logistic regression — TF-IDF + definition similarity,text
+förort,5,0.7222222222222222,Logistic regression — TF-IDF + definition similarity,text
+suga,1,0.6640826873385013,Logistic regression — TF-IDF + definition similarity,text
+suga,2,0.8522727272727273,Logistic regression — TF-IDF + definition similarity,text
+suga,3,0.6231884057971014,Logistic regression — TF-IDF + definition similarity,text
+suga,4,0.44680851063829785,Logistic regression — TF-IDF + definition similarity,text
+suga,5,0.4444444444444444,Logistic regression — TF-IDF + definition similarity,text
+motiv,1,0.8109839816933638,Logistic regression — TF-IDF + definition similarity,text
+motiv,2,0.8878143133462283,Logistic regression — TF-IDF + definition similarity,text
+motiv,3,0.8878143133462283,Logistic regression — TF-IDF + definition similarity,text
+motiv,4,0.827688651218063,Logistic regression — TF-IDF + definition similarity,text
+motiv,5,0.9439071566731141,Logistic regression — TF-IDF + definition similarity,text
+skär,mean,0.49870311272113926,Logistic regression — TF-IDF + definition similarity,text
+fröken,mean,0.6333956055285073,Logistic regression — TF-IDF + definition similarity,text
+dumpa,mean,0.7037232923900211,Logistic regression — TF-IDF + definition similarity,text
+exportera,mean,0.48439098916197565,Logistic regression — TF-IDF + definition similarity,text
+fru,mean,0.5300687513006075,Logistic regression — TF-IDF + definition similarity,text
+herre,mean,0.56815063063587,Logistic regression — TF-IDF + definition similarity,text
+förort,mean,0.6938395823267903,Logistic regression — TF-IDF + definition similarity,text
+suga,mean,0.6061593550982145,Logistic regression — TF-IDF + definition similarity,text
+motiv,mean,0.8716416832553995,Logistic regression — TF-IDF + definition similarity,text
+ALL,mean,0.6211192224909472,Logistic regression — TF-IDF + definition similarity,text
+skär,1,0.4791666666666667,Linear SVM — definition similarity,text
+skär,2,0.5396419437340154,Linear SVM — definition similarity,text
+skär,3,0.45054945054945056,Linear SVM — definition similarity,text
+skär,4,0.32142857142857145,Linear SVM — definition similarity,text
+skär,5,0.5043478260869565,Linear SVM — definition similarity,text
+fröken,1,0.4642857142857143,Linear SVM — definition similarity,text
+fröken,2,0.49712643678160917,Linear SVM — definition similarity,text
+fröken,3,0.47649572649572647,Linear SVM — definition similarity,text
+fröken,4,0.48043184885290147,Linear SVM — definition similarity,text
+fröken,5,0.5952380952380952,Linear SVM — definition similarity,text
+dumpa,1,0.5024509803921569,Linear SVM — definition similarity,text
+dumpa,2,0.6037267080745341,Linear SVM — definition similarity,text
+dumpa,3,0.6037267080745341,Linear SVM — definition similarity,text
+dumpa,4,0.6037267080745341,Linear SVM — definition similarity,text
+dumpa,5,0.5120192307692308,Linear SVM — definition similarity,text
+exportera,1,0.47916666666666663,Linear SVM — definition similarity,text
+exportera,2,0.38440492476060195,Linear SVM — definition similarity,text
+exportera,3,0.375,Linear SVM — definition similarity,text
+exportera,4,0.4,Linear SVM — definition similarity,text
+exportera,5,0.3409090909090909,Linear SVM — definition similarity,text
+fru,1,0.4614729672200936,Linear SVM — definition similarity,text
+fru,2,0.4040247678018576,Linear SVM — definition similarity,text
+fru,3,0.44999999999999996,Linear SVM — definition similarity,text
+fru,4,0.568815331010453,Linear SVM — definition similarity,text
+fru,5,0.5440900562851783,Linear SVM — definition similarity,text
+herre,1,0.4722222222222222,Linear SVM — definition similarity,text
+herre,2,0.4571428571428572,Linear SVM — definition similarity,text
+herre,3,0.5370281892021023,Linear SVM — definition similarity,text
+herre,4,0.5622988505747126,Linear SVM — definition similarity,text
+herre,5,0.5018315018315018,Linear SVM — definition similarity,text
+förort,1,0.7991071428571428,Linear SVM — definition similarity,text
+förort,2,0.5927601809954751,Linear SVM — definition similarity,text
+förort,3,0.5417156286721504,Linear SVM — definition similarity,text
+förort,4,0.6228571428571429,Linear SVM — definition similarity,text
+förort,5,0.7222222222222222,Linear SVM — definition similarity,text
+suga,1,0.35,Linear SVM — definition similarity,text
+suga,2,0.5606758832565284,Linear SVM — definition similarity,text
+suga,3,0.4901960784313726,Linear SVM — definition similarity,text
+suga,4,0.6090225563909775,Linear SVM — definition similarity,text
+suga,5,0.4282744282744283,Linear SVM — definition similarity,text
+motiv,1,0.7358567358567358,Linear SVM — definition similarity,text
+motiv,2,0.7898550724637681,Linear SVM — definition similarity,text
+motiv,3,0.8644226273959794,Linear SVM — definition similarity,text
+motiv,4,0.7756286266924565,Linear SVM — definition similarity,text
+motiv,5,0.8116883116883117,Linear SVM — definition similarity,text
+skär,mean,0.4590268916931321,Linear SVM — definition similarity,text
+fröken,mean,0.5027155643308093,Linear SVM — definition similarity,text
+dumpa,mean,0.565130067076998,Linear SVM — definition similarity,text
+exportera,mean,0.3958961364672719,Linear SVM — definition similarity,text
+fru,mean,0.4856806244635165,Linear SVM — definition similarity,text
+herre,mean,0.5061047241946792,Linear SVM — definition similarity,text
+förort,mean,0.6557324635208267,Linear SVM — definition similarity,text
+suga,mean,0.48763378927066137,Linear SVM — definition similarity,text
+motiv,mean,0.7954902748194502,Linear SVM — definition similarity,text
+ALL,mean,0.5392678373152606,Linear SVM — definition similarity,text
+skär,1,0.4117647058823529,Linear SVM — TF-IDF + definition similarity,text
+skär,2,0.6415770609318996,Linear SVM — TF-IDF + definition similarity,text
+skär,3,0.4117647058823529,Linear SVM — TF-IDF + definition similarity,text
+skär,4,0.7373271889400921,Linear SVM — TF-IDF + definition similarity,text
+skär,5,0.42424242424242425,Linear SVM — TF-IDF + definition similarity,text
+fröken,1,0.47761194029850745,Linear SVM — TF-IDF + definition similarity,text
+fröken,2,0.4852941176470588,Linear SVM — TF-IDF + definition similarity,text
+fröken,3,0.8258706467661692,Linear SVM — TF-IDF + definition similarity,text
+fröken,4,0.4852941176470588,Linear SVM — TF-IDF + definition similarity,text
+fröken,5,0.48484848484848486,Linear SVM — TF-IDF + definition similarity,text
+dumpa,1,0.6477732793522267,Linear SVM — TF-IDF + definition similarity,text
+dumpa,2,0.7583333333333333,Linear SVM — TF-IDF + definition similarity,text
+dumpa,3,0.7175324675324675,Linear SVM — TF-IDF + definition similarity,text
+dumpa,4,0.8273809523809523,Linear SVM — TF-IDF + definition similarity,text
+dumpa,5,0.6852713178294574,Linear SVM — TF-IDF + definition similarity,text
+exportera,1,0.4915254237288136,Linear SVM — TF-IDF + definition similarity,text
+exportera,2,0.4827586206896552,Linear SVM — TF-IDF + definition similarity,text
+exportera,3,0.4827586206896552,Linear SVM — TF-IDF + definition similarity,text
+exportera,4,0.4827586206896552,Linear SVM — TF-IDF + definition similarity,text
+exportera,5,0.49122807017543857,Linear SVM — TF-IDF + definition similarity,text
+fru,1,0.47115384615384615,Linear SVM — TF-IDF + definition similarity,text
+fru,2,0.47115384615384615,Linear SVM — TF-IDF + definition similarity,text
+fru,3,0.47115384615384615,Linear SVM — TF-IDF + definition similarity,text
+fru,4,0.47115384615384615,Linear SVM — TF-IDF + definition similarity,text
+fru,5,0.6470588235294118,Linear SVM — TF-IDF + definition similarity,text
+herre,1,0.47706422018348627,Linear SVM — TF-IDF + definition similarity,text
+herre,2,0.4818181818181818,Linear SVM — TF-IDF + definition similarity,text
+herre,3,0.4818181818181818,Linear SVM — TF-IDF + definition similarity,text
+herre,4,0.48148148148148145,Linear SVM — TF-IDF + definition similarity,text
+herre,5,0.48148148148148145,Linear SVM — TF-IDF + definition similarity,text
+förort,1,0.7991071428571428,Linear SVM — TF-IDF + definition similarity,text
+förort,2,0.6329254727474972,Linear SVM — TF-IDF + definition similarity,text
+förort,3,0.7664071190211346,Linear SVM — TF-IDF + definition similarity,text
+förort,4,0.6411483253588517,Linear SVM — TF-IDF + definition similarity,text
+förort,5,0.7285067873303167,Linear SVM — TF-IDF + definition similarity,text
+suga,1,0.7523809523809524,Linear SVM — TF-IDF + definition similarity,text
+suga,2,0.6231884057971014,Linear SVM — TF-IDF + definition similarity,text
+suga,3,0.6231884057971014,Linear SVM — TF-IDF + definition similarity,text
+suga,4,0.44680851063829785,Linear SVM — TF-IDF + definition similarity,text
+suga,5,0.45652173913043476,Linear SVM — TF-IDF + definition similarity,text
+motiv,1,0.8323863636363636,Linear SVM — TF-IDF + definition similarity,text
+motiv,2,0.8791666666666667,Linear SVM — TF-IDF + definition similarity,text
+motiv,3,0.9055887140531742,Linear SVM — TF-IDF + definition similarity,text
+motiv,4,0.7825,Linear SVM — TF-IDF + definition similarity,text
+motiv,5,0.9709273182957393,Linear SVM — TF-IDF + definition similarity,text
+skär,mean,0.5253352171758243,Linear SVM — TF-IDF + definition similarity,text
+fröken,mean,0.5517838614414559,Linear SVM — TF-IDF + definition similarity,text
+dumpa,mean,0.7272582700856874,Linear SVM — TF-IDF + definition similarity,text
+exportera,mean,0.48620587119464354,Linear SVM — TF-IDF + definition similarity,text
+fru,mean,0.5063348416289593,Linear SVM — TF-IDF + definition similarity,text
+herre,mean,0.48073270935656254,Linear SVM — TF-IDF + definition similarity,text
+förort,mean,0.7136189694629886,Linear SVM — TF-IDF + definition similarity,text
+suga,mean,0.5804176027487775,Linear SVM — TF-IDF + definition similarity,text
+motiv,mean,0.8741138125303888,Linear SVM — TF-IDF + definition similarity,text
+ALL,mean,0.6050890172916987,Linear SVM — TF-IDF + definition similarity,text
+skär,1,0.4117647058823529,Naive Bayes — TF-IDF + definition similarity,text
+skär,2,0.5670995670995671,Naive Bayes — TF-IDF + definition similarity,text
+skär,3,0.42857142857142855,Naive Bayes — TF-IDF + definition similarity,text
+skär,4,0.6041666666666666,Naive Bayes — TF-IDF + definition similarity,text
+skär,5,0.42424242424242425,Naive Bayes — TF-IDF + definition similarity,text
+fröken,1,0.4852941176470588,Naive Bayes — TF-IDF + definition similarity,text
+fröken,2,0.4852941176470588,Naive Bayes — TF-IDF + definition similarity,text
+fröken,3,0.4852941176470588,Naive Bayes — TF-IDF + definition similarity,text
+fröken,4,0.4852941176470588,Naive Bayes — TF-IDF + definition similarity,text
+fröken,5,0.48484848484848486,Naive Bayes — TF-IDF + definition similarity,text
+dumpa,1,0.5797101449275363,Naive Bayes — TF-IDF + definition similarity,text
+dumpa,2,0.5166666666666667,Naive Bayes — TF-IDF + definition similarity,text
+dumpa,3,0.40816326530612246,Naive Bayes — TF-IDF + definition similarity,text
+dumpa,4,0.6073500967117988,Naive Bayes — TF-IDF + definition similarity,text
+dumpa,5,0.5166666666666667,Naive Bayes — TF-IDF + definition similarity,text
+exportera,1,0.4915254237288136,Naive Bayes — TF-IDF + definition similarity,text
+exportera,2,0.4827586206896552,Naive Bayes — TF-IDF + definition similarity,text
+exportera,3,0.4827586206896552,Naive Bayes — TF-IDF + definition similarity,text
+exportera,4,0.4827586206896552,Naive Bayes — TF-IDF + definition similarity,text
+exportera,5,0.49122807017543857,Naive Bayes — TF-IDF + definition similarity,text
+fru,1,0.47115384615384615,Naive Bayes — TF-IDF + definition similarity,text
+fru,2,0.47115384615384615,Naive Bayes — TF-IDF + definition similarity,text
+fru,3,0.47115384615384615,Naive Bayes — TF-IDF + definition similarity,text
+fru,4,0.47115384615384615,Naive Bayes — TF-IDF + definition similarity,text
+fru,5,0.47572815533980584,Naive Bayes — TF-IDF + definition similarity,text
+herre,1,0.4818181818181818,Naive Bayes — TF-IDF + definition similarity,text
+herre,2,0.4818181818181818,Naive Bayes — TF-IDF + definition similarity,text
+herre,3,0.4818181818181818,Naive Bayes — TF-IDF + definition similarity,text
+herre,4,0.48148148148148145,Naive Bayes — TF-IDF + definition similarity,text
+herre,5,0.48148148148148145,Naive Bayes — TF-IDF + definition similarity,text
+förort,1,0.7963800904977376,Naive Bayes — TF-IDF + definition similarity,text
+förort,2,0.7532314923619272,Naive Bayes — TF-IDF + definition similarity,text
+förort,3,0.76,Naive Bayes — TF-IDF + definition similarity,text
+förort,4,0.6411483253588517,Naive Bayes — TF-IDF + definition similarity,text
+förort,5,0.7991071428571428,Naive Bayes — TF-IDF + definition similarity,text
+suga,1,0.44680851063829785,Naive Bayes — TF-IDF + definition similarity,text
+suga,2,0.44680851063829785,Naive Bayes — TF-IDF + definition similarity,text
+suga,3,0.44680851063829785,Naive Bayes — TF-IDF + definition similarity,text
+suga,4,0.44680851063829785,Naive Bayes — TF-IDF + definition similarity,text
+suga,5,0.45652173913043476,Naive Bayes — TF-IDF + definition similarity,text
+motiv,1,0.4485981308411215,Naive Bayes — TF-IDF + definition similarity,text
+motiv,2,0.4528301886792453,Naive Bayes — TF-IDF + definition similarity,text
+motiv,3,0.4528301886792453,Naive Bayes — TF-IDF + definition similarity,text
+motiv,4,0.44761904761904764,Naive Bayes — TF-IDF + definition similarity,text
+motiv,5,0.44761904761904764,Naive Bayes — TF-IDF + definition similarity,text
+skär,mean,0.4871689584924879,Naive Bayes — TF-IDF + definition similarity,text
+fröken,mean,0.485204991087344,Naive Bayes — TF-IDF + definition similarity,text
+dumpa,mean,0.5257113680557582,Naive Bayes — TF-IDF + definition similarity,text
+exportera,mean,0.48620587119464354,Naive Bayes — TF-IDF + definition similarity,text
+fru,mean,0.47206870799103806,Naive Bayes — TF-IDF + definition similarity,text
+herre,mean,0.4816835016835016,Naive Bayes — TF-IDF + definition similarity,text
+förort,mean,0.7499734102151319,Naive Bayes — TF-IDF + definition similarity,text
+suga,mean,0.4487511563367252,Naive Bayes — TF-IDF + definition similarity,text
+motiv,mean,0.4498993206875415,Naive Bayes — TF-IDF + definition similarity,text
+ALL,mean,0.5096296984160191,Naive Bayes — TF-IDF + definition similarity,text
+skär,1,0.41333333333333333,Logistic regression — definition similarity + year + period,temporal
+skär,2,0.595959595959596,Logistic regression — definition similarity + year + period,temporal
+skär,3,0.595959595959596,Logistic regression — definition similarity + year + period,temporal
+skär,4,0.5128205128205128,Logistic regression — definition similarity + year + period,temporal
+skär,5,0.5928571428571429,Logistic regression — definition similarity + year + period,temporal
+fröken,1,0.5333333333333333,Logistic regression — definition similarity + year + period,temporal
+fröken,2,0.5977011494252873,Logistic regression — definition similarity + year + period,temporal
+fröken,3,0.5748987854251012,Logistic regression — definition similarity + year + period,temporal
+fröken,4,0.453125,Logistic regression — definition similarity + year + period,temporal
+fröken,5,0.7166666666666667,Logistic regression — definition similarity + year + period,temporal
+dumpa,1,0.4873737373737374,Logistic regression — definition similarity + year + period,temporal
+dumpa,2,0.5024509803921569,Logistic regression — definition similarity + year + period,temporal
+dumpa,3,0.6640926640926641,Logistic regression — definition similarity + year + period,temporal
+dumpa,4,0.6547619047619048,Logistic regression — definition similarity + year + period,temporal
+dumpa,5,0.6037267080745341,Logistic regression — definition similarity + year + period,temporal
+exportera,1,0.3181818181818182,Logistic regression — definition similarity + year + period,temporal
+exportera,2,0.48863636363636365,Logistic regression — definition similarity + year + period,temporal
+exportera,3,0.4034090909090909,Logistic regression — definition similarity + year + period,temporal
+exportera,4,0.3453145057766367,Logistic regression — definition similarity + year + period,temporal
+exportera,5,0.5166666666666667,Logistic regression — definition similarity + year + period,temporal
+fru,1,0.5083014048531289,Logistic regression — definition similarity + year + period,temporal
+fru,2,0.5283789301755819,Logistic regression — definition similarity + year + period,temporal
+fru,3,0.46705426356589147,Logistic regression — definition similarity + year + period,temporal
+fru,4,0.5209059233449478,Logistic regression — definition similarity + year + period,temporal
+fru,5,0.6575052854122622,Logistic regression — definition similarity + year + period,temporal
+herre,1,0.46202247191011236,Logistic regression — definition similarity + year + period,temporal
+herre,2,0.4668911335578002,Logistic regression — definition similarity + year + period,temporal
+herre,3,0.620583717357911,Logistic regression — definition similarity + year + period,temporal
+herre,4,0.5622988505747126,Logistic regression — definition similarity + year + period,temporal
+herre,5,0.5739130434782609,Logistic regression — definition similarity + year + period,temporal
+förort,1,0.5982142857142857,Logistic regression — definition similarity + year + period,temporal
+förort,2,0.6329254727474972,Logistic regression — definition similarity + year + period,temporal
+förort,3,0.6296296296296295,Logistic regression — definition similarity + year + period,temporal
+förort,4,0.5661846496106786,Logistic regression — definition similarity + year + period,temporal
+förort,5,0.7643097643097643,Logistic regression — definition similarity + year + period,temporal
+suga,1,0.4484848484848485,Logistic regression — definition similarity + year + period,temporal
+suga,2,0.5606758832565284,Logistic regression — definition similarity + year + period,temporal
+suga,3,0.59375,Logistic regression — definition similarity + year + period,temporal
+suga,4,0.5438596491228069,Logistic regression — definition similarity + year + period,temporal
+suga,5,0.3923611111111111,Logistic regression — definition similarity + year + period,temporal
+motiv,1,0.6571096474234793,Logistic regression — definition similarity + year + period,temporal
+motiv,2,0.8423913043478262,Logistic regression — definition similarity + year + period,temporal
+motiv,3,0.8644226273959794,Logistic regression — definition similarity + year + period,temporal
+motiv,4,0.755960729312763,Logistic regression — definition similarity + year + period,temporal
+motiv,5,0.8017094017094017,Logistic regression — definition similarity + year + period,temporal
+skär,mean,0.5421860361860362,Logistic regression — definition similarity + year + period,temporal
+fröken,mean,0.5751449869700778,Logistic regression — definition similarity + year + period,temporal
+dumpa,mean,0.5824811989389994,Logistic regression — definition similarity + year + period,temporal
+exportera,mean,0.41444168903411527,Logistic regression — definition similarity + year + period,temporal
+fru,mean,0.5364291614703625,Logistic regression — definition similarity + year + period,temporal
+herre,mean,0.5371418433757593,Logistic regression — definition similarity + year + period,temporal
+förort,mean,0.6382527604023711,Logistic regression — definition similarity + year + period,temporal
+suga,mean,0.507826298395059,Logistic regression — definition similarity + year + period,temporal
+motiv,mean,0.7843187420378899,Logistic regression — definition similarity + year + period,temporal
+ALL,mean,0.5686914129789634,Logistic regression — definition similarity + year + period,temporal
+skär,1,0.40476190476190477,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+skär,2,0.595959595959596,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+skär,3,0.561128526645768,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+skär,4,0.4904214559386973,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+skär,5,0.525,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fröken,1,0.6031746031746031,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fröken,2,0.676923076923077,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fröken,3,0.6224961479198767,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fröken,4,0.47761194029850745,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fröken,5,0.6761904761904762,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+dumpa,1,0.4873737373737374,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+dumpa,2,0.5606060606060606,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+dumpa,3,0.7087517934002869,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+dumpa,4,0.7087517934002869,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+dumpa,5,0.618421052631579,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+exportera,1,0.4915254237288136,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+exportera,2,0.4827586206896552,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+exportera,3,0.4827586206896552,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+exportera,4,0.47368421052631576,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+exportera,5,0.4727272727272727,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fru,1,0.5722222222222222,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fru,2,0.5736434108527132,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fru,3,0.5350241545893719,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fru,4,0.5203488372093024,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fru,5,0.7813765182186234,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+herre,1,0.5114285714285715,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+herre,2,0.6961157654226962,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+herre,3,0.5615384615384615,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+herre,4,0.5918367346938775,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+herre,5,0.6083916083916083,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+förort,1,0.660633484162896,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+förort,2,0.6666666666666666,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+förort,3,0.7321428571428572,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+förort,4,0.6,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+förort,5,0.8316498316498316,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+suga,1,0.6067226890756303,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+suga,2,0.9423503325942351,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+suga,3,0.8045112781954887,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+suga,4,0.6090225563909775,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+suga,5,0.5257452574525745,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+motiv,1,0.7384751773049645,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+motiv,2,0.8878143133462283,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+motiv,3,0.8546365914786966,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+motiv,4,0.7797069994574064,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+motiv,5,0.8725274725274725,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+skär,mean,0.5154542966611932,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fröken,mean,0.6112792489013081,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+dumpa,mean,0.6167808874823901,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+exportera,mean,0.48069082967234245,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+fru,mean,0.5965230286184466,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+herre,mean,0.593862228295043,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+förort,mean,0.6982185679244503,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+suga,mean,0.6976704227417813,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+motiv,mean,0.8266321108229537,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+ALL,mean,0.6263457356799899,Logistic regression — TF-IDF + definition similarity + year + period,temporal
+skär,1,0.4373401534526854,Linear SVM — definition similarity + year + period,temporal
+skär,2,0.5488721804511278,Linear SVM — definition similarity + year + period,temporal
+skär,3,0.595959595959596,Linear SVM — definition similarity + year + period,temporal
+skär,4,0.5128205128205128,Linear SVM — definition similarity + year + period,temporal
+skär,5,0.6801346801346801,Linear SVM — definition similarity + year + period,temporal
+fröken,1,0.514637904468413,Linear SVM — definition similarity + year + period,temporal
+fröken,2,0.65,Linear SVM — definition similarity + year + period,temporal
+fröken,3,0.5748987854251012,Linear SVM — definition similarity + year + period,temporal
+fröken,4,0.453125,Linear SVM — definition similarity + year + period,temporal
+fröken,5,0.620414673046252,Linear SVM — definition similarity + year + period,temporal
+dumpa,1,0.45962732919254656,Linear SVM — definition similarity + year + period,temporal
+dumpa,2,0.6133333333333333,Linear SVM — definition similarity + year + period,temporal
+dumpa,3,0.6947368421052631,Linear SVM — definition similarity + year + period,temporal
+dumpa,4,0.6947368421052631,Linear SVM — definition similarity + year + period,temporal
+dumpa,5,0.5735294117647058,Linear SVM — definition similarity + year + period,temporal
+exportera,1,0.3181818181818182,Linear SVM — definition similarity + year + period,temporal
+exportera,2,0.48863636363636365,Linear SVM — definition similarity + year + period,temporal
+exportera,3,0.3772893772893773,Linear SVM — definition similarity + year + period,temporal
+exportera,4,0.4222222222222222,Linear SVM — definition similarity + year + period,temporal
+exportera,5,0.5166666666666667,Linear SVM — definition similarity + year + period,temporal
+fru,1,0.5083014048531289,Linear SVM — definition similarity + year + period,temporal
+fru,2,0.5416666666666666,Linear SVM — definition similarity + year + period,temporal
+fru,3,0.46705426356589147,Linear SVM — definition similarity + year + period,temporal
+fru,4,0.5209059233449478,Linear SVM — definition similarity + year + period,temporal
+fru,5,0.6575052854122622,Linear SVM — definition similarity + year + period,temporal
+herre,1,0.525,Linear SVM — definition similarity + year + period,temporal
+herre,2,0.47865853658536583,Linear SVM — definition similarity + year + period,temporal
+herre,3,0.620583717357911,Linear SVM — definition similarity + year + period,temporal
+herre,4,0.5622988505747126,Linear SVM — definition similarity + year + period,temporal
+herre,5,0.6028368794326241,Linear SVM — definition similarity + year + period,temporal
+förort,1,0.6329254727474972,Linear SVM — definition similarity + year + period,temporal
+förort,2,0.6666666666666666,Linear SVM — definition similarity + year + period,temporal
+förort,3,0.6,Linear SVM — definition similarity + year + period,temporal
+förort,4,0.6,Linear SVM — definition similarity + year + period,temporal
+förort,5,0.7963800904977376,Linear SVM — definition similarity + year + period,temporal
+suga,1,0.4484848484848485,Linear SVM — definition similarity + year + period,temporal
+suga,2,0.59375,Linear SVM — definition similarity + year + period,temporal
+suga,3,0.6267942583732058,Linear SVM — definition similarity + year + period,temporal
+suga,4,0.5438596491228069,Linear SVM — definition similarity + year + period,temporal
+suga,5,0.4485294117647059,Linear SVM — definition similarity + year + period,temporal
+motiv,1,0.7040133779264214,Linear SVM — definition similarity + year + period,temporal
+motiv,2,0.8423913043478262,Linear SVM — definition similarity + year + period,temporal
+motiv,3,0.8423913043478262,Linear SVM — definition similarity + year + period,temporal
+motiv,4,0.755960729312763,Linear SVM — definition similarity + year + period,temporal
+motiv,5,0.8215384615384616,Linear SVM — definition similarity + year + period,temporal
+skär,mean,0.5550254245637205,Linear SVM — definition similarity + year + period,temporal
+fröken,mean,0.5626152725879532,Linear SVM — definition similarity + year + period,temporal
+dumpa,mean,0.6071927517002224,Linear SVM — definition similarity + year + period,temporal
+exportera,mean,0.4245992895992896,Linear SVM — definition similarity + year + period,temporal
+fru,mean,0.5390867087685793,Linear SVM — definition similarity + year + period,temporal
+herre,mean,0.5578755967901227,Linear SVM — definition similarity + year + period,temporal
+förort,mean,0.6591944459823803,Linear SVM — definition similarity + year + period,temporal
+suga,mean,0.5322836335491135,Linear SVM — definition similarity + year + period,temporal
+motiv,mean,0.7932590354946597,Linear SVM — definition similarity + year + period,temporal
+ALL,mean,0.5812369065595601,Linear SVM — definition similarity + year + period,temporal
+skär,1,0.4666666666666667,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+skär,2,0.7333333333333334,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+skär,3,0.4117647058823529,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+skär,4,0.525,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+skär,5,0.3870967741935484,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fröken,1,0.7348484848484849,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fröken,2,0.4852941176470588,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fröken,3,0.8923076923076924,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fröken,4,0.4852941176470588,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fröken,5,0.48484848484848486,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+dumpa,1,0.6640926640926641,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+dumpa,2,0.6477732793522267,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+dumpa,3,0.6852713178294574,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+dumpa,4,0.7175324675324675,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+dumpa,5,0.6547619047619048,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+exportera,1,0.4915254237288136,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+exportera,2,0.4827586206896552,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+exportera,3,0.4827586206896552,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+exportera,4,0.4827586206896552,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+exportera,5,0.49122807017543857,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fru,1,0.46601941747572817,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fru,2,0.6464646464646464,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fru,3,0.56,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fru,4,0.56,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fru,5,0.6470588235294118,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+herre,1,0.6194926568758344,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+herre,2,0.6862385321100918,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+herre,3,0.4818181818181818,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+herre,4,0.48148148148148145,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+herre,5,0.6477987421383647,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+förort,1,0.7643097643097643,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+förort,2,0.6666666666666666,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+förort,3,0.7333333333333333,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+förort,4,0.6651785714285714,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+förort,5,0.8,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+suga,1,0.8522727272727273,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+suga,2,0.8522727272727273,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+suga,3,0.8522727272727273,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+suga,4,0.6231884057971014,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+suga,5,0.45652173913043476,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+motiv,1,0.7804359383306751,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+motiv,2,0.8791666666666667,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+motiv,3,0.8791666666666667,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+motiv,4,0.7587641117052881,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+motiv,5,0.9439071566731141,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+skär,mean,0.5047722960151803,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fröken,mean,0.616518579459756,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+dumpa,mean,0.6738863267137442,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+exportera,mean,0.48620587119464354,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+fru,mean,0.5759085774939573,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+herre,mean,0.5833659188847908,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+förort,mean,0.7258976671476671,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+suga,mean,0.7273056653491436,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+motiv,mean,0.8482881080084821,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+ALL,mean,0.6380165566963739,Linear SVM — TF-IDF + definition similarity + year + period,temporal
+skär,1,0.4117647058823529,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+skär,2,0.4117647058823529,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+skär,3,0.42857142857142855,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+skär,4,0.6041666666666666,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+skär,5,0.42424242424242425,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fröken,1,0.4852941176470588,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fröken,2,0.4852941176470588,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fröken,3,0.4852941176470588,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fröken,4,0.4852941176470588,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fröken,5,0.48484848484848486,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+dumpa,1,0.495164410058027,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+dumpa,2,0.40816326530612246,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+dumpa,3,0.40816326530612246,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+dumpa,4,0.40816326530612246,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+dumpa,5,0.40816326530612246,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+exportera,1,0.4915254237288136,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+exportera,2,0.4827586206896552,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+exportera,3,0.4827586206896552,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+exportera,4,0.4827586206896552,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+exportera,5,0.49122807017543857,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fru,1,0.47115384615384615,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fru,2,0.47115384615384615,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fru,3,0.47115384615384615,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fru,4,0.47115384615384615,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fru,5,0.47572815533980584,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+herre,1,0.4818181818181818,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+herre,2,0.4818181818181818,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+herre,3,0.4818181818181818,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+herre,4,0.48148148148148145,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+herre,5,0.48148148148148145,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+förort,1,0.7643097643097643,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+förort,2,0.660633484162896,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+förort,3,0.6329254727474972,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+förort,4,0.7222222222222222,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+förort,5,0.7991071428571428,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+suga,1,0.44680851063829785,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+suga,2,0.44680851063829785,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+suga,3,0.44680851063829785,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+suga,4,0.44680851063829785,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+suga,5,0.45652173913043476,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+motiv,1,0.4485981308411215,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+motiv,2,0.4528301886792453,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+motiv,3,0.4528301886792453,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+motiv,4,0.44761904761904764,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+motiv,5,0.44761904761904764,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+skär,mean,0.4561019862490451,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fröken,mean,0.485204991087344,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+dumpa,mean,0.42556349425650336,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+exportera,mean,0.48620587119464354,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+fru,mean,0.47206870799103806,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+herre,mean,0.4816835016835016,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+förort,mean,0.7158396172599045,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+suga,mean,0.4487511563367252,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+motiv,mean,0.4498993206875415,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
+ALL,mean,0.4912576274162497,Naive Bayes — TF-IDF + definition similarity + year + period,temporal
