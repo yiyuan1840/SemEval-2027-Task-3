@@ -1,5 +1,6 @@
 annotated-doc==0.0.7
 annotated-types==0.8.0
+anthropic==2.16.0
 anyio==4.16.0
 appnope==1.0.0
 asttokens==3.0.2
@@ -34,7 +35,10 @@ kiwisolver==1.5.1
 markdown-it-py==4.3.0
 MarkupSafe==3.0.4
 matplotlib==3.11.2
+<<<<<<< HEAD
 matplotlib-inline==0.2.2
+=======
+>>>>>>> claude-scores
 mdurl==0.1.2
 mpmath==1.3.0
 narwhals==2.29.0

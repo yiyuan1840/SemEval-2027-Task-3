@@ -1,9 +1,13 @@
 rubric.txt
 
 __pycache__/
+<<<<<<< HEAD
 
 .DS_Store
 
 .vscode
 pipeline.ipynb
 *.ipynb
+=======
+.venv/
+>>>>>>> claude-scores
