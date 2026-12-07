@@ -1,0 +1,11 @@
+model,era,both correct,both wrong,temporal fixed error,temporal introduced error
+Linear SVM — TF-IDF + definition similarity,modern,90,52,0,8
+Linear SVM — TF-IDF + definition similarity,old,86,41,9,4
+Linear SVM — definition similarity,modern,83,50,1,16
+Linear SVM — definition similarity,old,66,52,17,5
+Logistic regression — TF-IDF + definition similarity,modern,91,47,1,11
+Logistic regression — TF-IDF + definition similarity,old,75,42,17,6
+Logistic regression — definition similarity,modern,82,50,1,17
+Logistic regression — definition similarity,old,66,51,18,5
+Naive Bayes — TF-IDF + definition similarity,modern,126,23,0,1
+Naive Bayes — TF-IDF + definition similarity,old,98,42,0,0

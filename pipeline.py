@@ -52,6 +52,11 @@ test_rows = (
 if train_rows.empty or test_rows.empty:
     raise ValueError("The train or kvinna test split is empty.")
 
+# Save the prepared training features for the interpretable logistic model.
+# This includes `era` from relevent_cols and `definition_similarity` from
+# add_definition_similarity.
+train_rows.to_csv("data/train.csv", index=False)
+
 print(f"Training examples: {len(train_rows)}")
 print(f"kvinna test examples: {len(test_rows)}")
 
