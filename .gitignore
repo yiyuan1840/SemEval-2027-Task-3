@@ -5,5 +5,5 @@ __pycache__/
 .DS_Store
 
 .vscode
-
+pipeline.ipynb
 *.ipynb

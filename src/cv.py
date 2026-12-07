@@ -98,3 +98,122 @@ def within_cv(k: int, df: pd.DataFrame, SEED: int = 67) -> list :
             folds.append((train_indices, validation_indices))
 
     return folds 
+
+def macrof1(model_results) -> pd.DataFrame:
+    summary_rows = []
+
+    for model_name, results in model_results.items():
+        overall_row = results[
+            (results["word"] == "ALL") & (results["fold"] == "mean")
+        ].iloc[0]
+        summary_rows.append({
+            "model": model_name,
+            "mean_macro_f1": overall_row["macro_f1"],
+        })
+
+    summary = pd.DataFrame(summary_rows).sort_values(
+        "mean_macro_f1", ascending=False
+    )
+    display(summary)
+
+
+def model_feature_table() -> pd.DataFrame:
+    """Return a table pairing each text baseline with its temporal version.
+
+    Inputs:
+        None. Feature descriptions match the predictors in textModels.py and
+        tempModels.py.
+
+    Output:
+        A DataFrame with one row per text model and columns for the model
+        name, its text-only features, and the temporal features added to
+        those same text features.
+    """
+    rows = [
+        {
+            "model": "Logistic regression — definition similarity",
+            "text_only_features": "Definition similarity",
+            "temporal_features_added": "Year + period",
+        },
+        {
+            "model": "Logistic regression — TF-IDF + definition similarity",
+            "text_only_features": "Character n-gram TF-IDF + definition similarity",
+            "temporal_features_added": "Year + period",
+        },
+        {
+            "model": "Linear SVM — definition similarity",
+            "text_only_features": "Definition similarity",
+            "temporal_features_added": "Year + period",
+        },
+        {
+            "model": "Linear SVM — TF-IDF + definition similarity",
+            "text_only_features": "Character n-gram TF-IDF + definition similarity",
+            "temporal_features_added": "Year + period",
+        },
+        {
+            "model": "Naive Bayes - TF-IDF",
+            "text_only_features": "Character n-gram TF-IDF + definition similarity",
+            "temporal_features_added": "Year + period",
+        },
+    ]
+    return pd.DataFrame(rows)
+
+
+def compare_model_macro_f1(text_results: dict, temporal_results: dict) -> pd.DataFrame:
+    """Pair each text model's overall macro-F1 with its temporal counterpart.
+
+    Inputs:
+        text_results: Mapping of text model names to their evaluation
+            DataFrames from evaluate_within_cv.
+        temporal_results: Mapping of temporal model names to their evaluation
+            DataFrames from evaluate_within_cv.
+
+    Output:
+        A DataFrame with one row per baseline, its text features, text macro-F1,
+        added temporal features, temporal macro-F1, and the score difference
+        (temporal minus text).
+    """
+    pair_names = [
+        (
+            "Logistic regression — definition similarity",
+            "Logistic regression — definition similarity + year + period",
+        ),
+        (
+            "Logistic regression — TF-IDF + definition similarity",
+            "Logistic regression — TF-IDF + definition similarity + year + period",
+        ),
+        (
+            "Linear SVM — definition similarity",
+            "Linear SVM — definition similarity + year + period",
+        ),
+        (
+            "Linear SVM — TF-IDF + definition similarity",
+            "Linear SVM — TF-IDF + definition similarity + year + period",
+        ),
+        (
+            "Naive Bayes - TF-IDF",
+            "Naive Bayes — TF-IDF + definition similarity + year + period",
+        ),
+    ]
+    feature_rows = model_feature_table().set_index("model")
+    output_rows = []
+
+    for text_name, temporal_name in pair_names:
+        text_score = text_results[text_name].loc[
+            lambda results: (results["word"] == "ALL")
+            & (results["fold"] == "mean"), "macro_f1"
+        ].iloc[0]
+        temporal_score = temporal_results[temporal_name].loc[
+            lambda results: (results["word"] == "ALL")
+            & (results["fold"] == "mean"), "macro_f1"
+        ].iloc[0]
+        output_rows.append({
+            "model": text_name,
+            "text_only_features": feature_rows.loc[text_name, "text_only_features"],
+            "text_macro_f1": text_score,
+            "temporal_features_added": "Year + period",
+            "temporal_macro_f1": temporal_score,
+            "macro_f1_change": temporal_score - text_score,
+        })
+
+    return pd.DataFrame(output_rows)

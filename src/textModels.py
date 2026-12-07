@@ -5,6 +5,7 @@ from sklearn.base import clone
 from sklearn.compose import ColumnTransformer
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
+from sklearn.naive_bayes import MultinomialNB
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import MinMaxScaler
 from sklearn.svm import LinearSVC
@@ -96,6 +97,13 @@ predict_tfidf_similarity_svm = make_text_predictor(
     LinearSVC(
         class_weight="balanced",
         random_state=67,
+    ),
+    use_tfidf=True,
+)
+
+predict_tfidf_similarity_nb = make_text_predictor(
+    MultinomialNB(
+        class_prior=[0.5, 0.5],
     ),
     use_tfidf=True,
 )
