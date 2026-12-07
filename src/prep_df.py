@@ -12,6 +12,7 @@ def relevent_cols(df: pd.DataFrame) -> pd.DataFrame:
             "year",
             "period_label",
             "period_index",
+            "era",
             "label",
         ]
     ].copy()
